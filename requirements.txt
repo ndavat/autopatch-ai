@@ -1,5 +1,7 @@
 requests>=2.28
 PyGithub>=1.59
+libcst
+structlog
 
 # Dev / lint tools (optional for prototype)
 black

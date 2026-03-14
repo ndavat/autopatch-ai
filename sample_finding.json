@@ -6,8 +6,8 @@
   "path": "sample_repo/foo.py",
   "line": 1,
   "severity": "MINOR",
-  "message": "Unused import 'unused_module'",
+  "message": "Unused import 'os'",
   "metadata": {
-    "import_name": "unused_module"
+    "import_name": "os"
   }
 }
