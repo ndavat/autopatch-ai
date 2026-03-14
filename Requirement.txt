@@ -1,0 +1,36 @@
+Autonomous Auto Fixer
+0
+Consultation
+ID: 08055
+Stages
+1.	Team and Idea Submission
+2.	Hackathon Days
+3.	Evaluate - Top 8
+4.	Evaluate
+5.	Completed
+Idea Details
+Category/Theme
+AI
+Problem Statement
+Repetitive, low risk issues (code smells, formatting, minor refactors) pile up and distract developers from feature work. They’re easy but time consuming and often ignored, increasing technical debt. 
+Opportunity 
+Build an AI agent that monitors low risk issues from various sources like static analysis findings e.g., Sonar scan, white source scan, low impact bugs and potentially low risk tech debts and autogenerates code fixes with a PR description.  The expected outcome can be:  
+•	Identify and Auto-fix 10+ real findings 
+•	Create a PR for human review 
+•	Optional: Update/Fix code in the PR based on human comments (back and forth until resolved) 
+Proposed Solution
+Key Features/Functionality
+Technology Stack
+Potential Impact
+•	Reduction in backlog of minor code issues 
+•	Faster PR cycles and improved baseline code quality 
+•	Developers focus on complex, high value changes 
+ 
+Deliverables
+Link to work produced during Hackathon days
+Your Pitch (Video) 3-5 mins
+Presentation deck
+•	Comments
+Related:
+https://mcpmarket.com/server/sonar-issues
+

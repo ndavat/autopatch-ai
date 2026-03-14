@@ -1,0 +1,17 @@
+{
+  "source": "mend",
+  "finding_id": "MEND-1",
+  "rule": "dependency-vulnerability",
+  "repo": "sample_repo",
+  "path": "sample_repo/requirements.txt",
+  "line": 1,
+  "severity": "HIGH",
+  "message": "Vulnerable dependency requests",
+  "metadata": {
+    "package": "requests",
+    "fixed_version": "2.28.2",
+    "manifest_path": "sample_repo/requirements.txt",
+    "cve": "CVE-XXXX-YYYY",
+    "advisory_url": "https://example.com/advisory"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "source": "sonar",
+  "finding_id": "SONAR-1",
+  "rule": "bare-except",
+  "repo": "sample_repo",
+  "path": "sample_repo/foo.py",
+  "line": 4,
+  "severity": "MINOR",
+  "message": "Avoid using a bare except",
+  "metadata": {}
+}

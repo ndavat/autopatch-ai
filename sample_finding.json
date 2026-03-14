@@ -1,0 +1,13 @@
+{
+  "source": "sonar",
+  "finding_id": "SAMPLE-1",
+  "rule": "unused-import",
+  "repo": "sample_repo",
+  "path": "sample_repo/foo.py",
+  "line": 1,
+  "severity": "MINOR",
+  "message": "Unused import 'unused_module'",
+  "metadata": {
+    "import_name": "unused_module"
+  }
+}
