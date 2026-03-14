@@ -1,5 +1,4 @@
 import os
-import unused_module
 
 def greet(name):
     print(f"Hello, {name}")
