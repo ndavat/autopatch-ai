@@ -1,0 +1,10 @@
+[
+  {"source": "mend", "finding_id": "MEND-B-1", "severity": "BLOCKER", "path": "sample_repo/Frontend/package.json", "rule": "dependency-vulnerability", "message": "Prototype pollution in lodash", "metadata": {"package": "lodash", "fixed_version": "4.17.21"}},
+  {"source": "mend", "finding_id": "MEND-B-2", "severity": "BLOCKER", "path": "sample_repo/Frontend/package.json", "rule": "dependency-vulnerability", "message": "SSRF in axios", "metadata": {"package": "axios", "fixed_version": "0.21.2"}},
+  {"source": "mend", "finding_id": "MEND-B-3", "severity": "BLOCKER", "path": "sample_repo/Frontend/package.json", "rule": "dependency-vulnerability", "message": "Open Redirect in express", "metadata": {"package": "express", "fixed_version": "4.17.1"}},
+  {"source": "mend", "finding_id": "MEND-B-4", "severity": "BLOCKER", "path": "sample_repo/Frontend/package.json", "rule": "dependency-vulnerability", "message": "ReDoS in moment", "metadata": {"package": "moment", "fixed_version": "2.29.2"}},
+  {"source": "mend", "finding_id": "MEND-B-5", "severity": "BLOCKER", "path": "sample_repo/Frontend/package.json", "rule": "dependency-vulnerability", "message": "Prototype pollution in async", "metadata": {"package": "async", "fixed_version": "2.6.4"}},
+  {"source": "mend", "finding_id": "MEND-C-1", "severity": "CRITICAL", "path": "sample_repo/Frontend/package.json", "rule": "dependency-vulnerability", "message": "Vulnerability in tslib", "metadata": {"package": "tslib", "fixed_version": "1.14.1"}},
+  {"source": "mend", "finding_id": "MEND-C-2", "severity": "CRITICAL", "path": "sample_repo/Frontend/package.json", "rule": "dependency-vulnerability", "message": "Vulnerability in rxjs", "metadata": {"package": "rxjs", "fixed_version": "6.6.7"}},
+  {"source": "mend", "finding_id": "MEND-C-3", "severity": "CRITICAL", "path": "sample_repo/Frontend/package.json", "rule": "dependency-vulnerability", "message": "Vulnerability in zone.js", "metadata": {"package": "zone.js", "fixed_version": "0.10.3"}}
+]

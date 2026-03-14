@@ -1,5 +1,4 @@
-FROM python:3.11.6-slim
+FROM mcr.microsoft.com/dotnet/aspnet:6.0
 WORKDIR /app
-COPY . /app
-RUN pip install -r requirements.txt
-CMD ["python", "foo.py"]
+COPY . .
+ENTRYPOINT ["dotnet", "api.dll"]

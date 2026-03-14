@@ -1,0 +1,16 @@
+{
+  "source": "mend",
+  "finding_id": "MEND-2",
+  "rule": "dependency-vulnerability",
+  "repo": "sample_repo",
+  "path": "sample_repo/Frontend/package.json",
+  "line": 5,
+  "severity": "HIGH",
+  "message": "Vulnerable dependency lodash@4.17.20",
+  "metadata": {
+    "package": "lodash",
+    "fixed_version": "4.17.21",
+    "manifest_path": "sample_repo/Frontend/package.json",
+    "cve": "CVE-2020-28500"
+  }
+}

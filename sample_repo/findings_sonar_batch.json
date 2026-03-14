@@ -1,0 +1,10 @@
+[
+  {"source": "sonar", "finding_id": "SONAR-B-1", "severity": "BLOCKER", "path": "sample_repo/Backend/Controllers/UserController.cs", "rule": "sql-injection", "message": "SQL Injection vulnerability in Search method", "line": 13},
+  {"source": "sonar", "finding_id": "SONAR-B-2", "severity": "BLOCKER", "path": "sample_repo/Backend/Controllers/UserController.cs", "rule": "hardcoded-secret", "message": "Hardcoded AWS API Key detected", "line": 15},
+  {"source": "sonar", "finding_id": "SONAR-B-3", "severity": "BLOCKER", "path": "sample_repo/Frontend/src/app/app.component.ts", "rule": "xss", "message": "Potential Cross-Site Scripting (XSS) in template", "line": 5},
+  {"source": "sonar", "finding_id": "SONAR-B-4", "severity": "BLOCKER", "path": "sample_repo/Backend/api.csproj", "rule": "insecure-framework", "message": "Using an insecure framework version", "line": 4},
+  {"source": "sonar", "finding_id": "SONAR-B-5", "severity": "BLOCKER", "path": "sample_repo/Database/seed.sql", "rule": "raw-sql-exposure", "message": "Raw T-SQL exposure risk", "line": 1},
+  {"source": "sonar", "finding_id": "SONAR-C-1", "severity": "CRITICAL", "path": "sample_repo/Backend/Controllers/UserController.cs", "rule": "bare-catch", "message": "Critical: Bare catch block found", "line": 23},
+  {"source": "sonar", "finding_id": "SONAR-C-2", "severity": "CRITICAL", "path": "sample_repo/Frontend/src/app/app.component.ts", "rule": "improper-auth", "message": "Improper authentication logic in component", "line": 1},
+  {"source": "sonar", "finding_id": "SONAR-C-3", "severity": "CRITICAL", "path": "sample_repo/Backend/Controllers/UserController.cs", "rule": "weak-crypto", "message": "Using weak cryptographic hash", "line": 1}
+]

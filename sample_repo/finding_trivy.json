@@ -1,0 +1,15 @@
+{
+  "source": "trivy",
+  "finding_id": "TRV-2",
+  "rule": "trivy-base-image",
+  "repo": "sample_repo",
+  "path": "sample_repo/Dockerfile",
+  "line": 1,
+  "severity": "MEDIUM",
+  "message": "Vulnerable base image mcr.microsoft.com/dotnet/aspnet:6.0",
+  "metadata": {
+    "image_name": "mcr.microsoft.com/dotnet/aspnet",
+    "new_tag": "6.0-alpine",
+    "dockerfile_path": "sample_repo/Dockerfile"
+  }
+}

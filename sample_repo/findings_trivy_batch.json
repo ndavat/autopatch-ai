@@ -1,0 +1,10 @@
+[
+  {"source": "trivy", "finding_id": "TRV-B-1", "severity": "BLOCKER", "path": "sample_repo/Dockerfile", "rule": "trivy-base-image", "message": "High CVE in glibc", "metadata": {"image_name": "mcr.microsoft.com/dotnet/aspnet", "new_tag": "6.0-alpine"}},
+  {"source": "trivy", "finding_id": "TRV-B-2", "severity": "BLOCKER", "path": "sample_repo/Dockerfile", "rule": "trivy-base-image", "message": "Critical vulnerability in openssl", "metadata": {"image_name": "mcr.microsoft.com/dotnet/aspnet", "new_tag": "6.0-alpine"}},
+  {"source": "trivy", "finding_id": "TRV-B-3", "severity": "BLOCKER", "path": "sample_repo/Dockerfile", "rule": "trivy-base-image", "message": "Vulnerable libssl version", "metadata": {"image_name": "mcr.microsoft.com/dotnet/aspnet", "new_tag": "6.0-alpine"}},
+  {"source": "trivy", "finding_id": "TRV-B-4", "severity": "BLOCKER", "path": "sample_repo/Dockerfile", "rule": "trivy-base-image", "message": "Busybox vulnerability", "metadata": {"image_name": "mcr.microsoft.com/dotnet/aspnet", "new_tag": "6.0-alpine"}},
+  {"source": "trivy", "finding_id": "TRV-B-5", "severity": "BLOCKER", "path": "sample_repo/Dockerfile", "rule": "trivy-base-image", "message": "Wget security flaw", "metadata": {"image_name": "mcr.microsoft.com/dotnet/aspnet", "new_tag": "6.0-alpine"}},
+  {"source": "trivy", "finding_id": "TRV-C-1", "severity": "CRITICAL", "path": "sample_repo/Dockerfile", "rule": "root-user", "message": "Dockerfile runs as root"},
+  {"source": "trivy", "finding_id": "TRV-C-2", "severity": "CRITICAL", "path": "sample_repo/Dockerfile", "rule": "sensitive-files", "message": "Sensitive files included in image"},
+  {"source": "trivy", "finding_id": "TRV-C-3", "severity": "CRITICAL", "path": "sample_repo/Dockerfile", "rule": "outdated-ssh", "message": "Outdated SSH service in base image"}
+]

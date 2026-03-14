@@ -1,0 +1,11 @@
+{
+  "source": "sonar",
+  "finding_id": "SONAR-2",
+  "rule": "bare-catch",
+  "repo": "sample_repo",
+  "path": "sample_repo/Backend/Controllers/UserController.cs",
+  "line": 15,
+  "severity": "MINOR",
+  "message": "Avoid using a bare catch",
+  "metadata": {}
+}
